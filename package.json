@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "@actions/core": "^3.0.1",
-    "ignore": "^7.0.16",
+    "ignore": "^7.0.17",
     "probot": "^14.3.7"
   },
   "devDependencies": {
